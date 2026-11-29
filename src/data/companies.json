@@ -525,7 +525,8 @@
     "slug": "complement",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "9 Mothers",
@@ -2778,7 +2779,7 @@
     "slug": "thoughtworks",
     "discoveredVia": "hww-probe",
     "addedAt": "2026-07-30",
-    "failCount": 5
+    "failCount": 6
   },
   {
     "name": "Trivago",
@@ -3690,7 +3691,7 @@
     "slug": "axiom",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-16",
-    "failCount": 4
+    "failCount": 5
   },
   {
     "name": "Encord",

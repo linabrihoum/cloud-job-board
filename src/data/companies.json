@@ -1770,7 +1770,7 @@
     "slug": "beam",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "bdg",
@@ -1824,7 +1824,7 @@
     "slug": "nvidia:wd5:NVIDIAExternalCareerSite",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Salesforce",
@@ -1842,7 +1842,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Adobe",
@@ -1888,7 +1888,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Workday",
@@ -1897,7 +1897,7 @@
     "slug": "workday:wd5:Workday",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Wmeimg",
@@ -1905,7 +1905,7 @@
     "slug": "wmeimg:wd1:WMEGRP",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Vertexinc",
@@ -1913,7 +1913,7 @@
     "slug": "vertexinc:wd1:VertexInc",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Workwear",
@@ -3692,7 +3692,8 @@
     "slug": "axiom",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-16",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Encord",
@@ -4044,7 +4045,7 @@
     "slug": "getzuma",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-22",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Pylon",
@@ -5795,5 +5796,54 @@
     "discoveredVia": "yc-probe",
     "addedAt": "2026-11-27",
     "failCount": 0
+  },
+  {
+    "name": "Provectus",
+    "ats": "lever",
+    "slug": "provectus",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-02",
+    "failCount": 0,
+    "website": "provectus.com"
+  },
+  {
+    "name": "Cx2",
+    "ats": "lever",
+    "slug": "cx2",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-02",
+    "failCount": 0
+  },
+  {
+    "name": "Prowork.Ai",
+    "ats": "ashby",
+    "slug": "prowork.ai",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-02",
+    "failCount": 0
+  },
+  {
+    "name": "polaron",
+    "ats": "workable",
+    "slug": "polaron",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-02",
+    "failCount": 1
+  },
+  {
+    "name": "qualcomm:wd12:External",
+    "ats": "workday",
+    "slug": "qualcomm:wd12:External",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-02",
+    "failCount": 1
+  },
+  {
+    "name": "clio:wd3:ClioCareerSite",
+    "ats": "workday",
+    "slug": "clio:wd3:ClioCareerSite",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-02",
+    "failCount": 1
   }
 ]

@@ -1770,7 +1770,7 @@
     "slug": "beam",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 3
+    "failCount": 4
   },
   {
     "name": "bdg",
@@ -1824,7 +1824,7 @@
     "slug": "nvidia:wd5:NVIDIAExternalCareerSite",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Salesforce",
@@ -1833,7 +1833,7 @@
     "slug": "salesforce:wd12:External_Career_Site",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "CVS Health",
@@ -1842,7 +1842,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Adobe",
@@ -1851,7 +1851,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 0
   },
   {
     "name": "Dell Technologies",
@@ -1870,7 +1870,7 @@
     "slug": "capitalone:wd12:Capital_One",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 0
   },
   {
     "name": "Mastercard",
@@ -1879,7 +1879,7 @@
     "slug": "mastercard:wd1:CorporateCareers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Red Hat",
@@ -1888,7 +1888,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Workday",
@@ -1897,7 +1897,7 @@
     "slug": "workday:wd5:Workday",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Wmeimg",
@@ -1905,7 +1905,7 @@
     "slug": "wmeimg:wd1:WMEGRP",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 2
+    "failCount": 0
   },
   {
     "name": "Vertexinc",
@@ -1913,7 +1913,7 @@
     "slug": "vertexinc:wd1:VertexInc",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Workwear",
@@ -1921,7 +1921,7 @@
     "slug": "workwear:wd503:Careers",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 1
+    "failCount": 0
   },
   {
     "name": "23andme",
@@ -4045,7 +4045,7 @@
     "slug": "getzuma",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-22",
-    "failCount": 3
+    "failCount": 4
   },
   {
     "name": "Pylon",
@@ -4304,7 +4304,7 @@
     "slug": "ceritypartners:wd12:ceritypartnerscareers",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-09-01",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "ceritypartners:wd12:ceritypa",
@@ -5530,7 +5530,7 @@
     "slug": "digikey:wd5:Digi-Key",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-03",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Formal",
@@ -5828,7 +5828,7 @@
     "slug": "polaron",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-02",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "qualcomm:wd12:External",
@@ -5836,7 +5836,7 @@
     "slug": "qualcomm:wd12:External",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-02",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "clio:wd3:ClioCareerSite",
@@ -5844,7 +5844,7 @@
     "slug": "clio:wd3:ClioCareerSite",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-02",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Artosai",
@@ -5854,5 +5854,13 @@
     "discoveredVia": "yc-probe",
     "addedAt": "2026-12-03",
     "failCount": 0
+  },
+  {
+    "name": "uw:wd5:uwhires",
+    "ats": "workday",
+    "slug": "uw:wd5:uwhires",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-04",
+    "failCount": 1
   }
 ]

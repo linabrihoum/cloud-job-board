@@ -1825,7 +1825,8 @@
     "slug": "nvidia:wd5:NVIDIAExternalCareerSite",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Salesforce",
@@ -1843,7 +1844,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Adobe",
@@ -1852,7 +1853,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Dell Technologies",
@@ -1880,7 +1881,7 @@
     "slug": "mastercard:wd1:CorporateCareers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 5
+    "failCount": 6
   },
   {
     "name": "Red Hat",
@@ -1889,7 +1890,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 4
+    "failCount": 0
   },
   {
     "name": "Workday",
@@ -1898,7 +1899,8 @@
     "slug": "workday:wd5:Workday",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Wmeimg",
@@ -1906,7 +1908,7 @@
     "slug": "wmeimg:wd1:WMEGRP",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 3
+    "failCount": 4
   },
   {
     "name": "Vertexinc",
@@ -1914,7 +1916,8 @@
     "slug": "vertexinc:wd1:VertexInc",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Workwear",
@@ -5532,7 +5535,7 @@
     "slug": "digikey:wd5:Digi-Key",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-03",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Formal",
@@ -5830,7 +5833,8 @@
     "slug": "polaron",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-02",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Qualcomm",
@@ -5846,7 +5850,8 @@
     "slug": "clio:wd3:ClioCareerSite",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-02",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Artosai",
@@ -5863,7 +5868,7 @@
     "slug": "uw:wd5:uwhires",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-04",
-    "failCount": 4
+    "failCount": 5
   },
   {
     "name": "Firstwork",
@@ -5907,6 +5912,31 @@
     "slug": "david-ai",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-12-08",
+    "failCount": 0
+  },
+  {
+    "name": "Coder",
+    "website": "coder.com",
+    "ats": "ashby",
+    "slug": "coder",
+    "discoveredVia": "cncf-probe",
+    "addedAt": "2026-12-08",
+    "failCount": 0
+  },
+  {
+    "name": "stride-health-1",
+    "ats": "workable",
+    "slug": "stride-health-1",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-09",
+    "failCount": 1
+  },
+  {
+    "name": "Zeit Ai",
+    "ats": "ashby",
+    "slug": "zeit-ai",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-09",
     "failCount": 0
   }
 ]

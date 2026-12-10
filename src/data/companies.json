@@ -1316,7 +1316,7 @@
     "slug": "parabola-io",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 0,
+    "failCount": 1,
     "website": "parabola.io"
   },
   {
@@ -1844,7 +1844,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 0
   },
   {
     "name": "Adobe",
@@ -1853,7 +1853,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 0
   },
   {
     "name": "Dell Technologies",
@@ -1881,7 +1881,8 @@
     "slug": "mastercard:wd1:CorporateCareers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Red Hat",
@@ -1908,7 +1909,7 @@
     "slug": "wmeimg:wd1:WMEGRP",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 4
+    "failCount": 0
   },
   {
     "name": "Vertexinc",
@@ -5535,7 +5536,7 @@
     "slug": "digikey:wd5:Digi-Key",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-03",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Formal",
@@ -5863,12 +5864,12 @@
     "failCount": 0
   },
   {
-    "name": "uw:wd5:uwhires",
+    "name": "Uw",
     "ats": "workday",
     "slug": "uw:wd5:uwhires",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-04",
-    "failCount": 5
+    "failCount": 0
   },
   {
     "name": "Firstwork",
@@ -5929,7 +5930,7 @@
     "slug": "stride-health-1",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-09",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Zeit Ai",
@@ -5937,6 +5938,24 @@
     "slug": "zeit-ai",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-09",
+    "failCount": 0
+  },
+  {
+    "name": "Forerunner",
+    "website": "tryforerunner.com",
+    "ats": "ashby",
+    "slug": "forerunner",
+    "discoveredVia": "yc-probe",
+    "addedAt": "2026-12-10",
+    "failCount": 0
+  },
+  {
+    "name": "Finout",
+    "website": "finout.io",
+    "ats": "ashby",
+    "slug": "finout",
+    "discoveredVia": "cncf-probe",
+    "addedAt": "2026-12-10",
     "failCount": 0
   }
 ]

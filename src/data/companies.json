@@ -578,7 +578,8 @@
     "slug": "radical-numerics",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 0,
+    "website": "radicalnumerics.ai"
   },
   {
     "name": "Colonist",
@@ -1316,7 +1317,7 @@
     "slug": "parabola-io",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 5,
+    "failCount": 6,
     "website": "parabola.io"
   },
   {
@@ -1844,7 +1845,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Adobe",
@@ -1853,7 +1854,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Dell Technologies",
@@ -1891,7 +1892,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Workday",
@@ -1909,7 +1910,7 @@
     "slug": "wmeimg:wd1:WMEGRP",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Vertexinc",
@@ -5121,7 +5122,8 @@
     "slug": "menlo",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-10-03",
-    "failCount": 0
+    "failCount": 0,
+    "website": "menlo.ai"
   },
   {
     "name": "Bernard",
@@ -5537,7 +5539,7 @@
     "slug": "digikey:wd5:Digi-Key",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-03",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Formal",
@@ -5870,7 +5872,7 @@
     "slug": "uw:wd5:uwhires",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-04",
-    "failCount": 4
+    "failCount": 0
   },
   {
     "name": "Firstwork",
@@ -5931,7 +5933,8 @@
     "slug": "stride-health-1",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-09",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "Zeit Ai",
@@ -5999,6 +6002,14 @@
     "slug": "bild-ai",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-14",
+    "failCount": 0
+  },
+  {
+    "name": "Scorecard",
+    "ats": "ashby",
+    "slug": "scorecard",
+    "discoveredVia": "hn-who-is-hiring",
+    "addedAt": "2026-12-15",
     "failCount": 0
   }
 ]

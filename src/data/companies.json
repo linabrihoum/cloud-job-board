@@ -1846,7 +1846,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 5
+    "failCount": 0
   },
   {
     "name": "Adobe",
@@ -1855,7 +1855,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Dell Technologies",
@@ -1893,7 +1893,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Workday",
@@ -1911,7 +1911,7 @@
     "slug": "wmeimg:wd1:WMEGRP",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 5
+    "failCount": 6
   },
   {
     "name": "Vertexinc",
@@ -5540,7 +5540,7 @@
     "slug": "digikey:wd5:Digi-Key",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-03",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Formal",
@@ -5873,7 +5873,7 @@
     "slug": "uw:wd5:uwhires",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-04",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Firstwork",
@@ -6029,6 +6029,15 @@
     "slug": "nasdaq",
     "discoveredVia": "cncf-probe",
     "addedAt": "2026-12-16",
+    "failCount": 0
+  },
+  {
+    "name": "Blue",
+    "website": "heyblue.com",
+    "ats": "lever",
+    "slug": "blue",
+    "discoveredVia": "yc-probe",
+    "addedAt": "2026-12-17",
     "failCount": 0
   }
 ]

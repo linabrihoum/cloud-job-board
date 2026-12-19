@@ -1061,7 +1061,7 @@
     "slug": "tetsuwan",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "vvd",
@@ -1846,7 +1846,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 0
   },
   {
     "name": "Adobe",
@@ -1855,7 +1855,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 3
+    "failCount": 4
   },
   {
     "name": "Dell Technologies",
@@ -1893,7 +1893,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 3
+    "failCount": 0
   },
   {
     "name": "Workday",
@@ -3339,7 +3339,7 @@
     "slug": "rutter",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-09",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Fampay",
@@ -5541,7 +5541,7 @@
     "slug": "digikey:wd5:Digi-Key",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-03",
-    "failCount": 2
+    "failCount": 3
   },
   {
     "name": "Formal",
@@ -5874,7 +5874,7 @@
     "slug": "uw:wd5:uwhires",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-12-04",
-    "failCount": 4
+    "failCount": 5
   },
   {
     "name": "Firstwork",
@@ -6039,6 +6039,24 @@
     "slug": "blue",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-12-17",
+    "failCount": 0
+  },
+  {
+    "name": "Narrative",
+    "website": "usenarrative.ai",
+    "ats": "ashby",
+    "slug": "narrative",
+    "discoveredVia": "yc-probe",
+    "addedAt": "2026-12-19",
+    "failCount": 0
+  },
+  {
+    "name": "Rivet",
+    "website": "rivet.design",
+    "ats": "ashby",
+    "slug": "rivet",
+    "discoveredVia": "yc-probe",
+    "addedAt": "2026-12-19",
     "failCount": 0
   }
 ]

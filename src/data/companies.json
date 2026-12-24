@@ -1061,7 +1061,8 @@
     "slug": "tetsuwan",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 6
+    "failCount": 7,
+    "blocked": true
   },
   {
     "name": "vvd",
@@ -1846,7 +1847,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 4
+    "failCount": 5
   },
   {
     "name": "Adobe",
@@ -1855,7 +1856,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 2
+    "failCount": 0
   },
   {
     "name": "Dell Technologies",
@@ -1893,7 +1894,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 4
+    "failCount": 5
   },
   {
     "name": "Workday",
@@ -1929,7 +1930,7 @@
     "slug": "workwear:wd503:Careers",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-20",
-    "failCount": 1
+    "failCount": 0
   },
   {
     "name": "23andme",
@@ -3339,7 +3340,7 @@
     "slug": "rutter",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-09",
-    "failCount": 5
+    "failCount": 6
   },
   {
     "name": "Fampay",
@@ -3655,7 +3656,7 @@
     "slug": "defenseunicorns",
     "discoveredVia": "cncf-probe",
     "addedAt": "2026-08-14",
-    "failCount": 4
+    "failCount": 5
   },
   {
     "name": "Diagrid",
@@ -5515,7 +5516,7 @@
     "slug": "creditgenie",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-02",
-    "failCount": 0,
+    "failCount": 1,
     "website": "creditgenie.com"
   },
   {

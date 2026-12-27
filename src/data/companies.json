@@ -1856,7 +1856,7 @@
     "slug": "adobe:wd5:external_experienced",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Dell Technologies",
@@ -1894,7 +1894,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Workday",
@@ -5518,7 +5518,7 @@
     "slug": "creditgenie",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-02",
-    "failCount": 3,
+    "failCount": 4,
     "website": "creditgenie.com"
   },
   {

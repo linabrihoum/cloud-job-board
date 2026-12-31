@@ -1221,7 +1221,7 @@
     "slug": "kraken123",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 2,
+    "failCount": 3,
     "website": "kraken.tech"
   },
   {
@@ -1847,7 +1847,7 @@
     "slug": "cvshealth:wd1:CVS_Health_Careers",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Adobe",
@@ -1894,7 +1894,7 @@
     "slug": "redhat:wd5:jobs",
     "discoveredVia": "seed",
     "addedAt": "2026-07-19",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Workday",
@@ -5386,7 +5386,7 @@
     "slug": "treasuryprime",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-10-24",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Captivateiq",
@@ -5518,8 +5518,9 @@
     "slug": "creditgenie",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-11-02",
-    "failCount": 6,
-    "website": "creditgenie.com"
+    "failCount": 7,
+    "website": "creditgenie.com",
+    "blocked": true
   },
   {
     "name": "ControlPlane",

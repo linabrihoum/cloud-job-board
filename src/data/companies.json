@@ -1221,7 +1221,7 @@
     "slug": "kraken123",
     "discoveredVia": "hn-who-is-hiring",
     "addedAt": "2026-07-19",
-    "failCount": 4,
+    "failCount": 5,
     "website": "kraken.tech"
   },
   {
@@ -3189,7 +3189,7 @@
     "slug": "kalshi",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-08-05",
-    "failCount": 0
+    "failCount": 1
   },
   {
     "name": "Kepler",
@@ -4182,7 +4182,7 @@
     "slug": "langfuse",
     "discoveredVia": "cncf-probe",
     "addedAt": "2026-08-25",
-    "failCount": 1
+    "failCount": 2
   },
   {
     "name": "Voize",
@@ -5386,7 +5386,7 @@
     "slug": "treasuryprime",
     "discoveredVia": "yc-probe",
     "addedAt": "2026-10-24",
-    "failCount": 3
+    "failCount": 4
   },
   {
     "name": "Captivateiq",
